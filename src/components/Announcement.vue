@@ -1,14 +1,14 @@
 <script setup>
 defineProps({
   announcement: {
-    type: String,
+    type: Object,
     required: true
   }
 })
 </script>
 
 <template>
-  <p>{{ announcement }}</p>
+  <p v-if="announcement.text">{{ announcement['time'] }} : {{ announcement.text }}</p>
 </template>
 
 <style>

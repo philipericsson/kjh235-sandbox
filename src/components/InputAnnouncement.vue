@@ -1,4 +1,6 @@
 <script>
+import moment from 'moment';
+
 export default {
   data() {
     return {
@@ -7,7 +9,10 @@ export default {
   },
   methods: {
     onSubmit() {
-      this.$emit('announcementPosted', this.announcementText);
+      this.$emit('announcementPosted', {
+        text: this.announcementText,
+        time: moment().format("LLLL")
+      });
     }
   }
 }

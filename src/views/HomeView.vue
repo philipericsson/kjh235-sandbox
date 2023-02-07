@@ -7,7 +7,7 @@ import Announcement from '@/components/Announcement.vue'
 export default {
   data() {
     return {
-      latestAnnouncement: ''
+      latestAnnouncement: {}
     }
   },
   methods: {
