@@ -24,3 +24,9 @@ export default {
     <Announcement v-bind:announcement="latestAnnouncement" />
   </main>
 </template>
+
+<style>
+#app > main > * {
+  margin-bottom: 1em;
+}
+</style>

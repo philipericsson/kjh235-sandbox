@@ -10,3 +10,10 @@ defineProps({
 <template>
   <p>{{ announcement }}</p>
 </template>
+
+<style>
+p {
+  font-weight: bold;
+  font-size: 18pt;
+}
+</style>
